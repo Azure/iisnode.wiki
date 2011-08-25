@@ -1,6 +1,6 @@
 # iisnode wiki
 ## what is iisnode
-iisnode is a native IIS module that allows hosting of node.js application in IIS on Windows.
+iisnode is a native IIS module that allows hosting of node.js applications in IIS on Windows.
 ## benefits
 * **Process management**. The iisnode module takes care of lifetime management of node.exe processes making it simple to improve overall reliability. You don’t have to implement infrastructure to start, stop, and monitor the processes. 
 * **Scalability on multi-core servers**. Since node.exe is a single threaded process, it only scales to one CPU core. The iisnode module allows creation of multiple node.exe processes per application and load balances the HTTP traffic between them, therefore enabling full utilization of a server’s CPU capacity without requiring additional infrastructure code from an application developer. 
