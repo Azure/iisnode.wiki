@@ -32,7 +32,7 @@ iisnode is a native IIS module that allows hosting of node.js applications in II
 `http://localhost/node` (available after installation)
 
 ## faq
-[[faq]]
+[[iisnode faq]]
 
 ## resources & documentation
 * https://github.com/tjanczuk/iisnode/wiki
