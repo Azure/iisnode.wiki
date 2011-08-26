@@ -19,16 +19,18 @@ iisnode is a native IIS module that allows hosting of node.js applications in II
 * [IIS 7 header files from Windows SDK](http://msdn.microsoft.com/en-us/windows/bb980924) (development only)
 
 ## building
-`msbuild src\iisnode\iisnode.sln`    
+For 32 bit Windows:
+`msbuild /p:Platform=Win32 src\iisnode\iisnode.sln`
+
+For 64 bit Windows:
+`msbuild /p:Platform=x64 src\iisnode\iisnode.sln`
 
 ## installing after build
-`build\debug\install.bat`  
-(on 64-bit Windows systems, make sure the application pool associated with Default Web Site allows running 32 bit code; see [[iisnode faq]])
+`build\debug\%PROCESSOR_ARCHITECTURE%\install.bat`  
 
 ## installing from a download
 * [Download and unzip desired build](https://github.com/tjanczuk/iisnode/archives/master)
 * call `install.bat`
-* on 64-bit Windows systems, make sure the application pool associated with Default Web Site allows running 32 bit code; see [[iisnode faq]]
 
 ## samples
 `http://localhost/node` (available after installation)
