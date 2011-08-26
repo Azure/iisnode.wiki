@@ -1,5 +1,5 @@
-### Accessing iisnode samples after installation on a 64 bit Windows system fails
-iisnode is a 32 bit module and requires the application pool in IIS on a 64 bit Windows system to explicitly allow 32 bits modules. Check the advanced settings of the application pool running the Default Web Site in your IIS installation to ensure it allows loading of 32 bit modules.
+### Which binary version do I need to download?
+Please choose x86 flavors for installation on 32-bit Windows systems, and amd64 flavors for installation on 64-bit Windows systems. 
 
 ### Does iisnode block threads per request or connection
 iisnode is completely async and does not block threads per request or connection. It does allocate small amounts of memory for active requests.  
