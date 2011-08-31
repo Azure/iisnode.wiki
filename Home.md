@@ -15,28 +15,53 @@ iisnode is a native IIS module that allows hosting of node.js applications in II
 * Windows
 * IIS 7.x with IIS Management Tools
 * Latest node.exe Windows build from [nodejs.org](http://nodejs.org/#download) saved to %systemdrive%\node directory
-* [Visual Studio C++ Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express) (development only)
-* [IIS 7 header files from Windows SDK](http://msdn.microsoft.com/en-us/windows/bb980924) (development only)
+* [Visual Studio C++ Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express) (building iisnode only)
+* [IIS 7 header files from Windows SDK](http://msdn.microsoft.com/en-us/windows/bb980924) (building iisnode only)
+* your favorite text editor; [WebMatrix](http://www.microsoft.com/web/webmatrix/) is recommended (developing node.js apps on Windows only)
 
-## building
-For 32 bit Windows:
-`msbuild /p:Platform=Win32 src\iisnode\iisnode.sln`
+## installing for IIS 7.x from a download
+* [Download and unzip desired build for 32 or 64 bit Windows](https://github.com/tjanczuk/iisnode/archives/master)
+* call `install.bat` from administrative command window
 
-For 64 bit Windows:
-`msbuild /p:Platform=x64 src\iisnode\iisnode.sln`
+## installing for IIS Express (WebMatrix) from a download:
+(Note: you must use x86 build on both 32 and 64 bit Windows platforms)
 
-## installing after build
-`build\debug\%PROCESSOR_ARCHITECTURE%\install.bat`  
+On 32 bit Windows systems:
+`install_iisexpress.bat`
 
-## installing from a download
-* [Download and unzip desired build](https://github.com/tjanczuk/iisnode/archives/master)
-* call `install.bat`
+On 64 bit Windows systems:
+`%systemroot%\syswow64\cmd.exe /C install_iisexpress.bat`
 
 ## samples
-`http://localhost/node` (available after installation)
+`http://localhost/node` (available after IIS 7.x installation)
+
+## building
+32 bit:
+`msbuild /p:Platform=Win32 src\iisnode\iisnode.sln`
+
+64 bit:
+`msbuild /p:Platform=x64 src\iisnode\iisnode.sln`
+
+## installing for IIS 7.x after build
+From administrative command windows: `build\debug\%PROCESSOR_ARCHITECTURE%\install.bat`
+
+## installing for IIS Express (WebMatrix) from a build:
+(Note: you must use x86 build on both 32 and 64 bit Windows platforms)
+
+On 32 bit Windows systems:
+`build\debug\x86\install_iisexpress.bat`
+
+On 64 bit Windows systems:
+`%systemroot%\syswow64\cmd.exe /C build\debug\x86\install_iisexpress.bat`
 
 ## faq
 [[iisnode faq]]
+
+## howtos
+[the basics](http://tomasz.janczuk.org/2011/08/hosting-nodejs-applications-in-iis-on.html)  
+[using with express framework](http://tomasz.janczuk.org/2011/08/hosting-express-nodejs-applications-in.html)  
+[using with URL rewrite module](http://tomasz.janczuk.org/2011/08/using-url-rewriting-with-nodejs.html)  
+[using with WebMatrix and IIS Express](http://tomasz.janczuk.org/2011/08/developing-nodejs-applications-in.html)  
 
 ## resources & documentation
 * https://github.com/tjanczuk/iisnode/wiki
