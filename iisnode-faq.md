@@ -1,5 +1,7 @@
 ### Which binary version do I need to download?
-Please choose x86 flavors for installation on 32-bit Windows systems, and amd64 flavors for installation on 64-bit Windows systems. 
+When installing for IIS 7.x, please choose x86 flavors for installation on 32-bit Windows systems, and amd64 flavors for installation on 64-bit Windows systems. 
+
+When installing for IIS Express, please choose x86 flavor regardless of the bitness of your OS (IIS Express only ships 32 bit version currently).
 
 ### Does iisnode block threads per request or connection
 iisnode is completely async and does not block threads per request or connection. It does allocate small amounts of memory for active requests.  
