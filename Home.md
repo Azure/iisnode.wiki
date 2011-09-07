@@ -57,6 +57,10 @@ On 32 bit Windows systems:
 On 64 bit Windows systems:
 `%systemroot%\syswow64\cmd.exe /C build\debug\x86\install_iisexpress.bat`
 
+## running tests
+First install for IIS 7.x (see previous sections), then:
+`test\functional\test.bat`
+
 ## faq
 [[iisnode faq]]
 
