@@ -18,5 +18,5 @@ Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/mas
 [[iisnode faq]]
 
 ## resources & documentation
-* https://github.com/tjanczuk/iisnode/wiki
-* http://tomasz.janczuk.org
+https://github.com/tjanczuk/iisnode/wiki  
+http://tomasz.janczuk.org
