@@ -6,6 +6,9 @@
 * [iisnode for iis 7 (x86)](http://go.microsoft.com/?linkid=9784330)
 * [other downloads](https://github.com/tjanczuk/iisnode/downloads)
 
+## getting started
+Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+
 ## new in v0.1.14
 * support for HTTP 1.0 requests [#109](https://github.com/tjanczuk/iisnode/issues/109)
 * simplified support for multi-core machines (equivalent of cluster functionality) [#129](https://github.com/tjanczuk/iisnode/issues/129)
