@@ -9,6 +9,11 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.15
+* support for friendly HTTP 200 dev errors with capture of node.exe stdout and stderr output [#55] (https://github.com/tjanczuk/iisnode/issues/55)
+* enabled access to IIS server variables from node.js application (among other things, one can access the name of the authenticated user) [#87] (https://github.com/tjanczuk/iisnode/issues/87)
+* support for X-Forwarded-For header [#94](https://github.com/tjanczuk/iisnode/issues/94)
+
 ## new in v0.1.14
 * support for HTTP 1.0 requests [#109](https://github.com/tjanczuk/iisnode/issues/109)
 * simplified support for multi-core machines (equivalent of cluster functionality) [#129](https://github.com/tjanczuk/iisnode/issues/129)
