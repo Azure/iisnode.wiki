@@ -4,7 +4,7 @@
 * [iisnode for iis 7 express (webmatrix)](http://go.microsoft.com/?linkid=9784329)
 * [iisnode for iis 7 (x64)](http://go.microsoft.com/?linkid=9784331)
 * [iisnode for iis 7 (x86)](http://go.microsoft.com/?linkid=9784330)
-* [other downloads](https://github.com/tjanczuk/iisnode/downloads)
+* [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
