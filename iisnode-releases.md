@@ -9,6 +9,11 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.16
+* non-existing directories in the iisnode\@watchedFiles configuration section will now be ignored instead of preventing the service from starting [#143](https://github.com/tjanczuk/iisnode/issues/143)
+* installing iisnode in WOW mode on a x64 machine will now install only x86 bits instead of both x86 and x64 [#140](https://github.com/tjanczuk/iisnode/issues/140)
+* uninstalling iisnode for IIS Express after IIS Express had been uninstalled is now possible; previously it was not [#144](https://github.com/tjanczuk/iisnode/issues/144)
+
 ## new in v0.1.15
 * support for friendly HTTP 200 dev errors with capture of node.exe stdout and stderr output [#55] (https://github.com/tjanczuk/iisnode/issues/55)
 * enabled access to IIS server variables from node.js application (among other things, one can access the name of the authenticated user) [#87] (https://github.com/tjanczuk/iisnode/issues/87)
