@@ -9,6 +9,9 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.17
+* reduction of cold startup latency [#150](https://github.com/tjanczuk/iisnode/issues/150)
+
 ## new in v0.1.16
 * non-existing directories in the iisnode\@watchedFiles configuration section will now be ignored instead of preventing the service from starting [#143](https://github.com/tjanczuk/iisnode/issues/143)
 * installing iisnode in WOW mode on a x64 machine will now install only x86 bits instead of both x86 and x64 [#140](https://github.com/tjanczuk/iisnode/issues/140)
