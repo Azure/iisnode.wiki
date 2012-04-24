@@ -9,6 +9,10 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.18
+* support for multiple HTTP response headers with the same name (e.g. Set-Cookie) [#156](https://github.com/tjanczuk/iisnode/issues/156)
+* support for chunked transfer encoding of HTTP request entity body (e.g. file upload) [#152](https://github.com/tjanczuk/iisnode/issues/152)
+
 ## new in v0.1.17
 * reduction of cold startup latency [#150](https://github.com/tjanczuk/iisnode/issues/150)
 
