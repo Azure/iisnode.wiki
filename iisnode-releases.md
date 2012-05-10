@@ -9,6 +9,10 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.19
+* support for YAML configuration using iisnode.yml file [#158](https://github.com/tjanczuk/iisnode/issues/158)
+* changed installation location of iisnode for IIS Express to %programfiles%
+
 ## new in v0.1.18
 * support for multiple HTTP response headers with the same name (e.g. Set-Cookie) [#156](https://github.com/tjanczuk/iisnode/issues/156)
 * support for chunked transfer encoding of HTTP request entity body (e.g. file upload) [#152](https://github.com/tjanczuk/iisnode/issues/152)
