@@ -9,6 +9,12 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.1.20
+* better logging mechanism with support for scaling out to multiple servers [#168](https://github.com/tjanczuk/iisnode/issues/168)  
+* new MSI package for developers - contains x86 and x64 bits with symbols [#171](https://github.com/tjanczuk/iisnode/issues/171)  
+* enable integration with IIS output caching [#177](https://github.com/tjanczuk/iisnode/issues/177)  
+* increase named pipe connection retry count to allow for longer application initialization times [#174](https://github.com/tjanczuk/iisnode/issues/174)  
+
 ## new in v0.1.19
 * support for YAML configuration using iisnode.yml file [#158](https://github.com/tjanczuk/iisnode/issues/158)
 * changed installation location of iisnode for IIS Express to %programfiles%
