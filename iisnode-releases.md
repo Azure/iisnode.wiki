@@ -9,7 +9,7 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
-## new in 0.1.21
+## new in v0.1.21
 * support for Unicode file names [#179](https://github.com/tjanczuk/iisnode/issues/179)
 * fix IIS configuration schema in the iisnode-dev MSI package and add the log index template to the package [#185](https://github.com/tjanczuk/iisnode/issues/185)
 * fix link to log files in samples [#182](https://github.com/tjanczuk/iisnode/issues/182), [#190](https://github.com/tjanczuk/iisnode/issues/190)
