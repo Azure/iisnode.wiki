@@ -1,9 +1,9 @@
 # iisnode releases
 
 ## downloads
-* [iisnode for iis 7 express (webmatrix)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-express-v0.2.11-x86.msi)
-* [iisnode for iis 7/8 (x64)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x64.msi)
-* [iisnode for iis 7/8 (x86)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x86.msi)
+* [iisnode for iis 7 express (webmatrix)](https://github.com/azure/iisnode/releases/download/v0.2.11/iisnode-express-v0.2.11-x86.msi)
+* [iisnode for iis 7/8 (x64)](https://github.com/azure/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x64.msi)
+* [iisnode for iis 7/8 (x86)](https://github.com/azure/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x86.msi)
 * [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
