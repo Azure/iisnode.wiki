@@ -1,13 +1,64 @@
 # iisnode releases
 
 ## downloads
-* [iisnode for iis 7 express (webmatrix)](http://go.microsoft.com/?linkid=9784329)
-* [iisnode for iis 7 (x64)](http://go.microsoft.com/?linkid=9784331)
-* [iisnode for iis 7 (x86)](http://go.microsoft.com/?linkid=9784330)
+* [iisnode for iis 7 express (webmatrix)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-express-v0.2.11-x86.msi)
+* [iisnode for iis 7/8 (x64)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x64.msi)
+* [iisnode for iis 7/8 (x86)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x86.msi)
 * [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+
+## new in 0.2.11
+
+* Expand environment variables for settings in iisnode.yml 
+* Configurable debugger files location 
+* X-Forwarded-Proto header added when enableXFF setting is enabled.( see issue #265 )
+* Fixed urlrewrite functional test case - web.config had invalid characters that prevented IIS from reading the config.
+* Support for env variables in nodeProcessCommandLine value.
+* Issue #296 - query string lost when default document is used.
+* Close Directory handle if watched directory is deleted
+
+
+## new in 0.2.7 
+
+* ability to run iisnode 32-bit and 64-bit side by side on 64 bit systems (version matching the bitness of the the IIS worker process is automatically used at runtime) [#281](https://github.com/tjanczuk/iisnode/issues/281)  
+
+## new in 0.2.6 (codename Quincy)
+
+* stability and reliability improvements in auto-recycle and node.exe crash recovery
+* fix adding/removing of file watchers for auto-recycle [#273](https://github.com/tjanczuk/iisnode/issues/273)  
+* fix AV during graceful recycle of node.exe [#274](https://github.com/tjanczuk/iisnode/issues/274)  
+* avoid deadlock in graceful recycle and auto-update [#275](https://github.com/tjanczuk/iisnode/issues/275)  
+* fix AV during generation of iisnode-debug header while graceful recycle is in progress [#276](https://github.com/tjanczuk/iisnode/issues/276)  
+* fix request ref counting during graceful recycle of node.exe [#278](https://github.com/tjanczuk/iisnode/issues/278)  
+* fix deadlock during generation of iisnode-debug header while graceful recycle is in progress [#279](https://github.com/tjanczuk/iisnode/issues/279)  
+
+## new in 0.2.5
+
+* version 0.2.5 never shipped
+
+## new in 0.2.4
+
+* fix in handling of large HTTP request headers [#266](https://github.com/tjanczuk/iisnode/issues/266)  
+* fix in handling of large file uploads and downloads [#255](https://github.com/tjanczuk/iisnode/issues/255)  
+
+## new in 0.2.3
+* support for configuring iisnode using environment variables [#220](https://github.com/tjanczuk/iisnode/issues/220)  
+* fix bug in interceptor file cleanup logic [#253](https://github.com/tjanczuk/iisnode/issues/253)  
+
+## new in 0.2.2
+* statically link standard C library, VC redist no longer required [#243](https://github.com/tjanczuk/iisnode/issues/243)  
+
+## new in 0.2.1
+* fix regression on Windows Server 2008 [#231](https://github.com/tjanczuk/iisnode/issues/231)  
+
+## new in v0.2.0
+* **support for Websockets** on IIS 8 and Windows 8 or Windows Server 2012 [#205](https://github.com/tjanczuk/iisnode/issues/205)
+* improved support for node.js x64 [#178](https://github.com/tjanczuk/iisnode/issues/178)
+* improved diagnostics with iisnode-debug response header [#212](https://github.com/tjanczuk/iisnode/issues/212)
+* move to Visual Studio 2012 toolset [#204](https://github.com/tjanczuk/iisnode/issues/204)
+* bug fixes
 
 ## new in v0.1.21
 * support for Unicode file names [#179](https://github.com/tjanczuk/iisnode/issues/179)
