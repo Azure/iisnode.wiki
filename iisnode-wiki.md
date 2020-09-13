@@ -25,7 +25,7 @@ iisnode is a native IIS module that allows hosting of node.js application in IIS
 `build\debug\install.bat`
 
 ## installing from a download
-* [Download and unzip desired build](https://github.com/tjanczuk/iisnode/archives/master)
+* [Download and unzip desired build](https://github.com/jdarangor/iisnode/archives/master)
 * call install.bat
 
 ## samples
@@ -35,5 +35,5 @@ iisnode is a native IIS module that allows hosting of node.js application in IIS
 [[faq]]
 
 ## resources & documentation
-* https://github.com/tjanczuk/iisnode/wiki
+* https://github.com/jdarangor/iisnode/wiki
 * http://tomasz.janczuk.org
